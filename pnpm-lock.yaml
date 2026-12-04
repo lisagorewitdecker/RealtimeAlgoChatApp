@@ -17608,7 +17608,7 @@ snapshots:
       '@isaacs/nonrecursive-glob-match': 1.0.1
       brace-expansion: 5.0.12
 
-  minimatch@11.0.7:
+  minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.21
 
